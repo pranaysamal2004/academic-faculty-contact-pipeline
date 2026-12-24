@@ -1,0 +1,18 @@
+# Exclude scraped contact data and spreadsheets (prevents committing personal emails)
+*.xlsx
+*.xls
+*.csv
+data/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
