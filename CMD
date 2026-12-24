@@ -1,0 +1,3 @@
+python stage1_discover_urls_v3.py
+python stage1_discover_urls_v3.py --retry-failed
+python sample.py
