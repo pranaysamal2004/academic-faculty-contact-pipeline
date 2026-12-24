@@ -1,0 +1,6 @@
+git init
+git add stage1_discover_urls_v3.py stage2_extract_contacts_v3.py requirements.txt .gitignore README.md
+git commit -m "Initial commit: two-stage multi-tier academic faculty contact pipeline (v3)"
+git branch -M main
+git remote add origin https://github.com/<your-username>/academic-faculty-contact-pipeline.git
+git push -u origin main
